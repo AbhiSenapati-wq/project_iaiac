@@ -1,0 +1,1 @@
+export default function StudentEnquiryBanner({ onClick }) { return ( <div className="fixed bottom-0 left-0 right-0 z-40 bg-[#665D1E] md:hidden"> <button onClick={onClick} className="w-full py-4 text-black font-bold text-center" > 🎓 Student Enquiry </button> </div> ); } 

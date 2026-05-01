@@ -1,0 +1,15 @@
+Options -MultiViews
+RewriteEngine On
+
+# 301 Redirect www to non-www (CANONICAL FIX)
+RewriteCond %{HTTP_HOST} ^www\.prismmedia\.org [NC]
+RewriteRule ^(.*)$ https://prismmedia.org/$1 [R=301,L]
+
+# Strip trailing slashes from blog posts (redirect /blog/slug/ to /blog/slug)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^blog/(.+)/$ /blog/$1 [R=301,L]
+
+# React Router fallback - must be last
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [QSA,L]

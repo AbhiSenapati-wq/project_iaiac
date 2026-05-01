@@ -1,0 +1,144 @@
+/* ═══════════════════════════════════════════════════════════════
+   DROPDOWN & NAVIGATION STYLING
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Dropdown option styling for better visibility */
+select, optgroup option {
+  background-color: #FAFAFA;
+  color: #1E0A30;
+  padding: 10px;
+  border: 1px solid #D1BFDF;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+select:hover, select:focus {
+  border-color: #4A1580;
+  box-shadow: 0 0 0 3px rgba(74, 21, 128, 0.1);
+  outline: none;
+}
+
+select option {
+  background: #F3F0F7;
+  color: #1E0A30;
+  padding: 8px;
+  border-radius: 4px;
+  margin: 4px 0;
+}
+
+select option:checked {
+  background: linear-gradient(#4A1580, #4A1580);
+  background-color: #4A1580;
+  color: #FFFFFF;
+}
+
+/* Dropdown option hover state */
+select option:hover {
+  background: #E8DFEF;
+  color: #1E0A30;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   LOGO SECTION STYLING
+   ═══════════════════════════════════════════════════════════════ */
+
+.logo-section {
+  background: linear-gradient(135deg, #4A1580 0%, #1E0A30 100%);
+  padding: 60px 20px;
+  text-align: center;
+  border-top: 3px solid #C89030;
+}
+
+.logo-section-content {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-section img {
+  height: 120px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(200, 144, 48, 0.2));
+  transition: transform 0.3s ease;
+}
+
+.logo-section img:hover {
+  transform: scale(1.05);
+}
+
+.logo-section-text {
+  color: #F3F0F7;
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
+
+.logo-section-accent {
+  color: #C89030;
+  font-weight: 700;
+}
+
+.logo-badge {
+  display: inline-block;
+  background: rgba(200, 144, 48, 0.2);
+  border: 2px solid #C89030;
+  color: #C89030;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   FOOTER IMPROVEMENTS
+   ═══════════════════════════════════════════════════════════════ */
+
+footer {
+  background: linear-gradient(180deg, #1E0A30 0%, #150618 100%) !important;
+  border-top: 2px solid rgba(200, 144, 48, 0.3);
+}
+
+footer img {
+  filter: drop-shadow(0 8px 16px rgba(200, 144, 48, 0.2));
+}
+
+footer a:hover {
+  color: #C89030 !important;
+  text-decoration: underline;
+  transition: all 0.3s ease;
+}
+
+footer h4 {
+  color: #C89030;
+  border-bottom: 2px solid rgba(200, 144, 48, 0.5);
+  padding-bottom: 8px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE DROPDOWN
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  select, select option {
+    font-size: 16px;
+  }
+  
+  .logo-section {
+    padding: 40px 16px;
+  }
+  
+  .logo-section img {
+    height: 80px;
+  }
+  
+  .logo-section-text {
+    font-size: 14px;
+  }
+}

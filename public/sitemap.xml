@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Core Pages -->
+  <url><loc>https://inaiaiac.in/index</loc><lastmod>2026-03-31</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://inaiaiac.in/about-us</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inaiaiac.in/contact-us</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://inaiaiac.in/gallery</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://inaiaiac.in/blog</loc><lastmod>2026-03-31</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://inaiaiac.in/talenthub</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://inaiaiac.in/student-work</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://inaiaiac.in/students-profile</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://inaiaiac.in/privacy-policy-prismmedia</loc><lastmod>2026-03-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://inaiaiac.in/terms-conditions</loc><lastmod>2026-03-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://inaiaiac.in/cookie-policy</loc><lastmod>2026-03-31</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+
+  <!-- AI Course -->
+  <url><loc>https://inaiaiac.in/courses/applied-ai-program</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+
+  <!-- Animation & VFX Courses -->
+  <url><loc>https://inaiaiac.in/courses/bsc-in-animation-and-multimedia</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://inaiaiac.in/courses/diploma-in-animation-digital-media</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://inaiaiac.in/courses/adv-diploma-in-multimedia-and-animation</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inaiaiac.in/courses/adv-diploma-in-multimedia-animation-and-vfx</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inaiaiac.in/courses/professional-in-animation-vfx</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://inaiaiac.in/courses/professional-in-broadcast-design</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Design Courses -->
+  <url><loc>https://inaiaiac.in/courses/bachelor-of-interior-design-bid</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inaiaiac.in/courses/certification-in-ui-ux-design</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inaiaiac.in/courses/certification-in-graphics-design</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Media & Marketing Courses -->
+  <url><loc>https://iaiac.in/courses/certification-in-video-editing</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://inaiaiac.in/courses/certification-in-photography</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iaiac.in/courses/certification-in-digital-marketing</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iaiac.in/courses/professional-in-digital-marketing-digital-media</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Specialization Courses -->
+  <url><loc>https://inaiaiac.in/courses/specialization-3d-architect-visualization</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://iaiac.in/courses/specialization-in-video-editing-motion-graphics</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Game -->
+  <url><loc>https://iaiac.in/game</loc><lastmod>2026-03-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+</urlset>
+

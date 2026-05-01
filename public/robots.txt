@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Block build/dev artifacts
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /.vite/
+
+# Block private documents
+Disallow: /assets/documents/
+
+# Sitemap
+Sitemap: https://iaiac.in/sitemap.xml

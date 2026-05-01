@@ -1,0 +1,309 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Snow + Midnight Plum Theme - Comprehensive Color System
+   ═══════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* PRIMARY COLORS - Midnight Plum */
+  --primary-50: #F3F0F7;
+  --primary-100: #E8DFEF;
+  --primary-200: #D1BFDF;
+  --primary-300: #BA9FCF;
+  --primary-400: #A37FBF;
+  --primary-500: #4A1580;    /* Main brand color */
+  --primary-600: #3D1069;
+  --primary-700: #300A52;
+  --primary-800: #1E0A30;    /* Dark heading color */
+  --primary-900: #150618;
+
+  /* ACCENT COLORS - Gold */
+  --accent-50: #FEF6E8;
+  --accent-100: #FDE8C9;
+  --accent-200: #FBC993;
+  --accent-300: #F9AB5D;
+  --accent-400: #F78D27;
+  --accent-500: #C89030;     /* Main accent color */
+  --accent-600: #B87420;
+  --accent-700: #A25C15;
+  --accent-800: #8C440A;
+  --accent-900: #762C00;
+
+  /* BACKGROUND COLORS */
+  --bg-light: #FAFAFA;       /* Snow white */
+  --bg-surface: #F3F0F7;     /* Light lavender surface */
+  --bg-tertiary: #F9F9F9;    /* Light gray */
+  --bg-dark: #1E0A30;        /* Dark plum background */
+
+  /* TEXT COLORS */
+  --text-primary: #1E0A30;   /* Dark heading text */
+  --text-secondary: #4A3060; /* Body text - deep plum */
+  --text-muted: #9CA3AF;     /* Muted/secondary text */
+  --text-light: #FAFAFA;     /* Light text on dark */
+  --text-white: #FFFFFF;
+
+  /* UTILITY COLORS */
+  --border-light: #E8DFEF;
+  --border-dark: #D1BFDF;
+  --shadow-primary: 0 10px 20px rgba(74, 21, 128, 0.15);
+  --shadow-accent: 0 10px 20px rgba(200, 144, 48, 0.15);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   THEME-SPECIFIC CLASSES
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* Primary Background */
+.bg-primary-theme {
+  background-color: var(--primary-500);
+}
+
+/* Accent Background */
+.bg-accent-theme {
+  background-color: var(--accent-500);
+}
+
+/* Surface Background */
+.bg-surface-theme {
+  background-color: var(--bg-surface);
+}
+
+/* Dark Background */
+.bg-dark-theme {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+/* Light Background */
+.bg-light-theme {
+  background-color: var(--bg-light);
+  color: var(--text-primary);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   BUTTON STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.btn-primary-theme {
+  background-color: var(--primary-500);
+  color: var(--text-white);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-theme:hover {
+  background-color: var(--primary-700);
+  box-shadow: var(--shadow-primary);
+}
+
+.btn-accent-theme {
+  background-color: var(--accent-500);
+  color: var(--text-white);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-accent-theme:hover {
+  background-color: var(--accent-700);
+  box-shadow: var(--shadow-accent);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   TEXT STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.text-primary-theme {
+  color: var(--text-primary);
+}
+
+.text-secondary-theme {
+  color: var(--text-secondary);
+}
+
+.text-muted-theme {
+  color: var(--text-muted);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   BORDER STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.border-primary-theme {
+  border-color: var(--primary-500);
+}
+
+.border-accent-theme {
+  border-color: var(--accent-500);
+}
+
+.border-light-theme {
+  border-color: var(--border-light);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   HEADER THEME
+   ═══════════════════════════════════════════════════════════════════ */
+
+.header-bg-theme {
+  background-color: var(--text-white);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.nav-link-theme {
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.nav-link-theme:hover,
+.nav-link-theme.active {
+  color: var(--primary-500);
+  background-color: var(--primary-50);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   FOOTER THEME
+   ═══════════════════════════════════════════════════════════════════ */
+
+.footer-bg-theme {
+  background-color: var(--text-white);
+  border-top: 1px solid var(--border-light);
+}
+
+.footer-link-theme {
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+}
+
+.footer-link-theme:hover {
+  color: var(--accent-500);
+}
+
+.footer-social-icon-theme {
+  background-color: var(--primary-50);
+  color: var(--primary-500);
+  transition: all 0.3s ease;
+}
+
+.footer-social-icon-theme:hover {
+  background-color: var(--accent-500);
+  color: var(--text-white);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   CARD & SECTION STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.card-theme {
+  background-color: var(--text-white);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px rgba(74, 21, 128, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card-theme:hover {
+  box-shadow: var(--shadow-primary);
+  transform: translateY(-4px);
+}
+
+.section-theme {
+  padding: 60px 20px;
+  background-color: var(--bg-light);
+}
+
+.section-surface-theme {
+  padding: 60px 20px;
+  background-color: var(--bg-surface);
+}
+
+.section-dark-theme {
+  padding: 60px 20px;
+  background-color: var(--primary-800);
+  color: var(--text-white);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   BADGE STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.badge-primary-theme {
+  background-color: var(--primary-50);
+  color: var(--primary-500);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-accent-theme {
+  background-color: #FDE8C9;
+  color: var(--accent-500);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   INPUT FIELD STYLES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.input-theme {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: var(--text-white);
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.input-theme:focus {
+  outline: none;
+  border-color: var(--primary-500);
+  box-shadow: 0 0 0 3px rgba(74, 21, 128, 0.1);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   GRADIENT UTILITIES
+   ═══════════════════════════════════════════════════════════════════ */
+
+.gradient-primary-theme {
+  background: linear-gradient(135deg, var(--primary-500) 0%, var(--primary-700) 100%);
+  color: var(--text-white);
+}
+
+.gradient-accent-theme {
+  background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-700) 100%);
+  color: var(--text-white);
+}
+
+.gradient-text-theme {
+  background: linear-gradient(135deg, var(--primary-500) 0%, var(--accent-500) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   RESPONSIVE ADJUSTMENTS
+   ═══════════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  .section-theme,
+  .section-surface-theme,
+  .section-dark-theme {
+    padding: 40px 16px;
+  }
+}
